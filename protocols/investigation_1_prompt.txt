@@ -1,0 +1,21 @@
+/deepresearch Conduct a critical prior-art investigation into retrospective verification of arrival decisions in mobile robot navigation.
+
+Proposed TRACE method to challenge: Following a learned visual navigation agent's arrival declaration, reconstruct its recent trajectory under competing destination hypotheses using relative odometry, predict expected historical LiDAR observations from a registered map, select a computationally budgeted Top-K subset of historical observations according to their predicted discriminative value between competing hypotheses, and compare recorded observations against candidate predictions to support, challenge, or abstain from the arrival declaration without runtime ground-truth labels.
+
+Investigate whether existing methods already perform:
+1. Historical LiDAR observation verification.
+2. Retrospective trajectory reconstruction.
+3. Competing destination hypothesis testing.
+4. Informative historical observation selection.
+5. Computationally budgeted place recognition.
+6. Detection of incorrect visual navigation arrival decisions.
+7. Verification without runtime ground-truth labels.
+8. Uncertainty-aware acceptance and abstention.
+
+Include research from robotics, SLAM, autonomous driving, satellite navigation integrity monitoring, active localisation, visual place recognition, and runtime verification. Prioritise peer-reviewed papers and publicly available code.
+
+For each relevant method provide: Full citation and DOI, publication venue and year, core mathematical mechanism, required sensors, required prior information, experimental environment, evaluation metrics, limitations, available source code, and exact overlap with TRACE.
+
+Identify the ten closest competing methods. Actively search for evidence that invalidates TRACE's proposed novelty. Distinguish full-text findings from abstract-only findings. Do not invent citations or assume an unreported capability is absent. Produce a novelty assessment, evidence matrix, research gap analysis, and reproducibility report.
+
+Work non-interactively: do not ask clarifying questions; proceed with reasonable assumptions and write all outputs into the outputs/ directory of the current working directory.

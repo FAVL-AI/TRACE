@@ -1,0 +1,37 @@
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+auth.json
+*credentials*
+*secret*
+*token*
+
+# Environments, dependencies, caches, build output
+.venv/
+venv/
+node_modules/
+npm-global/
+__pycache__/
+*.pyc
+.cache/
+dist/
+build/
+target/
+
+# Agent runtime state and logs
+.feynman/
+outputs/feynman-sessions/
+*.bak
+*.log
+!outputs/feynman_inv1_run.log
+
+# Third-party literature (copyright) and large binaries
+literature/
+*.pdf
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp

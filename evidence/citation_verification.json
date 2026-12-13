@@ -1,0 +1,832 @@
+{
+ "verified_at": "2026-12-13T16:18:00Z",
+ "method": "Crossref REST /works/<doi>",
+ "crossref": [
+  {
+   "doi": "10.1109/LRA.2024.3483045",
+   "ok": true,
+   "title": "Improving Visual Place Recognition Based Robot Navigation by Verifying Localization Estimates",
+   "venue": "IEEE Robotics and Automation Letters",
+   "year": 2024,
+   "authors": "Owen Claxton, Connor Malone, Helen Carson, Jason J. Ford, Gabe Bolton, Iman Shames, Michael Milford",
+   "vol": "9",
+   "issue": "12",
+   "page": "11098-11105"
+  },
+  {
+   "doi": "10.1109/LRA.2022.3143298",
+   "ok": true,
+   "title": "Hypotheses Disambiguation in Retrospective",
+   "venue": "IEEE Robotics and Automation Letters",
+   "year": 2022,
+   "authors": "Ohad Shelly, Vadim Indelman",
+   "vol": "7",
+   "issue": "2",
+   "page": "2321-2328"
+  },
+  {
+   "doi": "10.1109/LRA.2022.3191205",
+   "ok": true,
+   "title": "Predicting to Improve: Integrity Measures for Assessing Visual Localization Performance",
+   "venue": "IEEE Robotics and Automation Letters",
+   "year": 2022,
+   "authors": "Helen Carson, Jason J. Ford, Michael Milford",
+   "vol": "7",
+   "issue": "4",
+   "page": "9627-9634"
+  },
+  {
+   "doi": "10.1109/ICRA.2019.8794115",
+   "ok": true,
+   "title": "Recursive Integrity Monitoring for Mobile Robot Localization Safety",
+   "venue": "2019 International Conference on Robotics and Automation (ICRA)",
+   "year": 2019,
+   "authors": "Guillermo Duenas Arana, Osama Abdul Hafez, Mathieu Joerger, Matthew Spenko",
+   "page": "305-311"
+  },
+  {
+   "doi": "10.1109/LRA.2020.2975769",
+   "ok": true,
+   "title": "Quantifying Robot Localization Safety: A New Integrity Monitoring Method for Fixed-Lag Smoothing",
+   "venue": "IEEE Robotics and Automation Letters",
+   "year": 2020,
+   "authors": "Osama Abdul Hafez, Guillermo Duenas Arana, Mathieu Joerger, Matthew Spenko",
+   "vol": "5",
+   "issue": "2",
+   "page": "3182-3189"
+  },
+  {
+   "doi": "10.1109/TAES.2018.2850381",
+   "ok": true,
+   "title": "Quantifying Safety of Laser-Based Navigation",
+   "venue": "IEEE Transactions on Aerospace and Electronic Systems",
+   "year": 2019,
+   "authors": "Mathieu Joerger, Boris Pervan",
+   "vol": "55",
+   "issue": "1",
+   "page": "273-288"
+  },
+  {
+   "doi": "10.1109/LRA.2019.2929999",
+   "ok": true,
+   "title": "Misalignment Recognition Using Markov Random Fields With Fully Connected Latent Variables for Detecting Localization Failures",
+   "venue": "IEEE Robotics and Automation Letters",
+   "year": 2019,
+   "authors": "Naoki Akai, Luis Yoichi Morales, Takatsugu Hirayama, Hiroshi Murase",
+   "vol": "4",
+   "issue": "4",
+   "page": "3955-3962"
+  },
+  {
+   "doi": "10.1109/TITS.2022.3164397",
+   "ok": true,
+   "title": "Detection of Localization Failures Using Markov Random Fields With Fully Connected Latent Variables for Safe LiDAR-Based Automated Driving",
+   "venue": "IEEE Transactions on Intelligent Transportation Systems",
+   "year": 2022,
+   "authors": "Naoki Akai, Yasuhiro Akagi, Takatsugu Hirayama, Takayuki Morikawa, Hiroshi Murase",
+   "vol": "23",
+   "issue": "10",
+   "page": "17130-17142"
+  },
+  {
+   "doi": "10.1109/70.964673",
+   "ok": true,
+   "title": "Active global localization for a mobile robot using multiple hypothesis tracking",
+   "venue": "IEEE Transactions on Robotics and Automation",
+   "year": 2001,
+   "authors": "P. Jensfelt, S. Kristensen",
+   "vol": "17",
+   "issue": "5",
+   "page": "748-760"
+  },
+  {
+   "doi": "10.1016/S0921-8890(98)00049-9",
+   "ok": true,
+   "title": "Active Markov localization for mobile robots",
+   "venue": "Robotics and Autonomous Systems",
+   "year": 1998,
+   "authors": "Dieter Fox, Wolfram Burgard, Sebastian Thrun",
+   "vol": "25",
+   "issue": "3-4",
+   "page": "195-207"
+  },
+  {
+   "doi": "10.1109/TRO.2018.2872402",
+   "ok": true,
+   "title": "Attention and Anticipation in Fast Visual-Inertial Navigation",
+   "venue": "IEEE Transactions on Robotics",
+   "year": 2019,
+   "authors": "Luca Carlone, Sertac Karaman",
+   "vol": "35",
+   "issue": "1",
+   "page": "1-20"
+  },
+  {
+   "doi": "10.1016/j.artint.2023.103998",
+   "ok": true,
+   "title": "Monitoring of perception systems: Deterministic, probabilistic, and learning-based fault detection and identification",
+   "venue": "Artificial Intelligence",
+   "year": 2023,
+   "authors": "Pasquale Antonante, Heath G. Nilsen, Luca Carlone",
+   "vol": "325",
+   "page": "103998"
+  },
+  {
+   "doi": "10.1002/j.2161-4296.1988.tb00955.x",
+   "ok": true,
+   "title": "Autonomous GPS Integrity Monitoring Using the Pseudorange Residual",
+   "venue": "Navigation",
+   "year": 1988,
+   "authors": "BRADFORD W. PARKINSON, PENINA AXELRAD",
+   "vol": "35",
+   "issue": "2",
+   "page": "255-274"
+  },
+  {
+   "doi": "10.1109/ICRA.2012.6224623",
+   "ok": true,
+   "title": "SeqSLAM: Visual route-based navigation for sunny summer days and stormy winter nights",
+   "venue": "2012 IEEE International Conference on Robotics and Automation",
+   "year": 2012,
+   "authors": "Michael J. Milford, Gordon. F. Wyeth",
+   "page": "1643-1649"
+  },
+  {
+   "doi": "10.1177/0278364920948594",
+   "ok": true,
+   "title": "A resource-aware approach to collaborative loop-closure detection with provable performance guarantees",
+   "venue": "The International Journal of Robotics Research",
+   "year": 2021,
+   "authors": "Yulun Tian, Kasra Khosoussi, Jonathan P How",
+   "vol": "40",
+   "issue": "10-11",
+   "page": "1212-1233"
+  },
+  {
+   "doi": "10.1109/CVPR52733.2024.01545",
+   "ok": true,
+   "title": "Instance-Aware Exploration-Verification-Exploitation for Instance ImageGoal Navigation",
+   "venue": "2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+   "year": 2024,
+   "authors": "Xiaohan Lei, Min Wang, Wengang Zhou, Li Li, Houqiang Li",
+   "page": "16329-16339"
+  },
+  {
+   "doi": "10.1109/LRA.2024.3390548",
+   "ok": true,
+   "title": "rWiFiSLAM: Effective WiFi Ranging Based SLAM System in Ambient Environments",
+   "venue": "IEEE Robotics and Automation Letters",
+   "year": 2024,
+   "authors": "Bo Wei, Mingcen Gao, Fuliang Li, Chengwen Luo, Sen Wang, Jin Zhang",
+   "vol": "9",
+   "issue": "6",
+   "page": "5362-5369"
+  },
+  {
+   "doi": "10.1109/ICRA48891.2023.10161227",
+   "ok": true,
+   "title": "GNM: A General Navigation Model to Drive Any Robot",
+   "venue": "2023 IEEE International Conference on Robotics and Automation (ICRA)",
+   "year": 2023,
+   "authors": "Dhruv Shah, Ajay Sridhar, Arjun Bhorkar, Noriaki Hirose, Sergey Levine",
+   "page": "7226-7233"
+  },
+  {
+   "doi": "10.1109/IROS45743.2020.9341384",
+   "ok": true,
+   "title": "ARAS: Ambiguity-aware Robust Active SLAM based on Multi-hypothesis State and Map Estimations",
+   "venue": "2020 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+   "year": 2020,
+   "authors": "Ming Hsiao, Joshua G. Mangelson, Sudharshan Suresh, Christian Debrunner, Michael Kaess",
+   "page": "5037-5044"
+  },
+  {
+   "doi": "10.1109/IROS.2018.8593953",
+   "ok": true,
+   "title": "Scan Context: Egocentric Spatial Descriptor for Place Recognition Within 3D Point Cloud Map",
+   "venue": "2018 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+   "year": 2018,
+   "authors": "Giseop Kim, Ayoung Kim",
+   "page": "4802-4809"
+  }
+ ],
+ "arxiv_api_entries": [
+  "http://arxiv.org/abs/2611.20730v1 | 2026-11-16T08:36:51Z | Selective Sensor Acquisition for Multimodal Place Recognition | Margaux Edwards, Tobias Fischer, Michael Milford | doi:undefined | jref:undefined",
+  "http://arxiv.org/abs/1901.05925v1 | 2019-01-17T17:44:10Z | Resource-Aware Algorithms for Distributed Loop Closure Detection with Provable Performance Guarantees | Yulun Tian, Kasra Khosoussi, Jonathan P. How | doi:undefined | jref:undefined",
+  "http://arxiv.org/abs/2605.16932v3 | 2026-05-16T10:59:51Z | BAT-Nav: Belief-Based Arbitration and Termination via Remaining Discoverability in Multi-Goal Semantic Navigation | Xi Lin, Kangyi Wu, Jiayi Li, Jiaqiao Tang, Qingrong He, Lin Zhao | doi:undefined | jref:undefined",
+  "http://arxiv.org/abs/2212.08418v1 | 2022-12-16T11:38:52Z | rWiFiSLAM: Effective WiFi Ranging based SLAM System in Ambient Environments | Bo Wei, Mingcen Gao, Chengwen Luo, Sen Wang, Jin Zhang | doi:undefined | jref:undefined",
+  "http://arxiv.org/abs/2610.28476v1 | 2026-10-20T16:27:33Z | CLOSER: Evidence-Aware Active Visual Verification for Embodied Object-Goal Navigation | Pengying Wu, Mingye Jiang, Yunze Hu, Zhejia Wen, Kangjie Zhou, Zongru Yang | doi:undefined | jref:undefined",
+  "http://arxiv.org/abs/2510.24680v3 | 2025-10-28T17:45:26Z | InFeR: Informed Failure Resilience in Learned Visual Navigation Control | Zishuo Wang, Joel Loo, David Hsu | doi:undefined | jref:undefined",
+  "http://arxiv.org/abs/2407.08162v2 | 2024-07-11T03:47:14Z | Improving Visual Place Recognition Based Robot Navigation By Verifying Localization Estimates | Owen Claxton, Connor Malone, Helen Carson, Jason Ford, Gabe Bolton, Iman Shames | doi:10.1109/LRA.2024.3483045 | jref:IEEE Robotics and Automation Letters 2024",
+  "http://arxiv.org/abs/2604.05351v4 | 2026-04-07T02:45:07Z | ANYIMAGENAV: Any-View 3D Geometry for Pose-Accurate Image-Goal Navigation | Yijie Deng, Xinran Wu, Zihan Dai, Yik-Cheung Tam | doi:undefined | jref:undefined",
+  "http://arxiv.org/abs/2511.01219v7 | 2025-11-03T04:30:49Z | Tackling the Kidnapped Robot Problem via Sparse Feasible Hypothesis Sampling and Reliable Batched Multi-Stage Inference | Muhua Zhang, Lei Ma, Ying Wu, Kai Shen, Deqing Huang, Henry Leung | doi:10.1109/TIM.2026.3694741 | jref:undefined",
+  "http://arxiv.org/abs/2607.17103v2 | 2026-07-19T07:15:43Z | Move First, Commit Later: Selective LiDAR-to-BIM Global Initialization by Verifying Proposals Against Competing Explanations | Yujie Zhang, Yuxuan Guo, Zeheng Fan, Jinyue Liu, Xiaohui Jia, Guang Yang | doi:undefined | jref:undefined",
+  "http://arxiv.org/abs/2611.34764v1 | 2026-11-25T17:32:43Z | Anytime-Valid Sequential Verification for Sensing-Efficient Robot Navigation under Perception Uncertainty | Saad Korchi, Abderrahim Waga | doi:undefined | jref:undefined"
+ ],
+ "verified_at_inv3": "2026-12-13 (Europe/London, GMT) — Investigation 3",
+ "investigation_3": {
+  "method": "Crossref REST /works/<doi> (and /works?query.bibliographic for DOI discovery), arXiv export API id_list, JMLR landing page, GitHub repo URL HTTP status (api.github.com returned 403 rate-limit; html page checked instead)",
+  "crossref_new": [
+   {
+    "doi": "10.1214/13-AOS1144",
+    "ok": true,
+    "title": "Active sequential hypothesis testing",
+    "venue": "The Annals of Statistics",
+    "year": 2013,
+    "authors": "Mohammad Naghshvar, Tara Javidi",
+    "vol": "41",
+    "issue": "6",
+    "page": "2703-2738"
+   },
+   {
+    "doi": "10.1214/aoms/1177706205",
+    "ok": true,
+    "title": "Sequential Design of Experiments",
+    "venue": "The Annals of Mathematical Statistics",
+    "year": 1959,
+    "authors": "Herman Chernoff",
+    "vol": "30",
+    "issue": "3",
+    "page": "755-770"
+   },
+   {
+    "doi": "10.1109/LRA.2026.3760726",
+    "ok": true,
+    "title": "ESVNav: Evidence Based Stop Verification for Vision-and-Language Navigation in Continuous Environments",
+    "venue": "IEEE Robotics and Automation Letters",
+    "year": 2026,
+    "authors": "Rui Zhang, Chao Qi, Jianqin Yin",
+    "page": "1-8"
+   },
+   {
+    "doi": "10.1109/TRO.2018.2872402",
+    "ok": true,
+    "title": "Attention and Anticipation in Fast Visual-Inertial Navigation",
+    "venue": "IEEE Transactions on Robotics",
+    "year": 2019,
+    "authors": "Luca Carlone, Sertac Karaman",
+    "vol": "35",
+    "issue": "1",
+    "page": "1-20"
+   },
+   {
+    "doi": "10.1016/j.artint.2023.103998",
+    "ok": true,
+    "title": "Monitoring of perception systems: Deterministic, probabilistic, and learning-based fault detection and identification",
+    "venue": "Artificial Intelligence",
+    "year": 2023,
+    "authors": "Pasquale Antonante, Heath G. Nilsen, Luca Carlone",
+    "vol": "325",
+    "page": "103998"
+   },
+   {
+    "doi": "10.1109/LRA.2022.3191205",
+    "ok": true,
+    "title": "Predicting to Improve: Integrity Measures for Assessing Visual Localization Performance",
+    "venue": "IEEE Robotics and Automation Letters",
+    "year": 2022,
+    "authors": "Helen Carson, Jason J. Ford, Michael Milford",
+    "vol": "7",
+    "issue": "4",
+    "page": "9627-9634"
+   },
+   {
+    "doi": "10.1109/LRA.2019.2929999",
+    "ok": true,
+    "title": "Misalignment Recognition Using Markov Random Fields With Fully Connected Latent Variables for Detecting Localization Failures",
+    "venue": "IEEE Robotics and Automation Letters",
+    "year": 2019,
+    "authors": "Naoki Akai, Luis Yoichi Morales, Takatsugu Hirayama, Hiroshi Murase",
+    "vol": "4",
+    "issue": "4",
+    "page": "3955-3962"
+   },
+   {
+    "doi": "10.1109/70.964673",
+    "ok": true,
+    "title": "Active global localization for a mobile robot using multiple hypothesis tracking",
+    "venue": "IEEE Transactions on Robotics and Automation",
+    "year": 2001,
+    "authors": "P. Jensfelt, S. Kristensen",
+    "vol": "17",
+    "issue": "5",
+    "page": "748-760"
+   },
+   {
+    "doi": "10.1016/S0921-8890(98)00049-9",
+    "ok": true,
+    "title": "Active Markov localization for mobile robots",
+    "venue": "Robotics and Autonomous Systems",
+    "year": 1998,
+    "authors": "Dieter Fox, Wolfram Burgard, Sebastian Thrun",
+    "vol": "25",
+    "issue": "3-4",
+    "page": "195-207"
+   },
+   {
+    "doi": "10.1109/tase.2026.3684100",
+    "ok": true,
+    "title": "ROVER: Robust Loop Closure Verification With Trajectory Prior in Repetitive Environments",
+    "venue": "IEEE Transactions on Automation Science and Engineering",
+    "year": 2026,
+    "authors": "Jingwen Yu, Jiayi Yang, Jianhao Jiao, Anjun Hu, Zhonghang Liu, Jiankun Wang, Ping Tan, Hong Zhang",
+    "vol": "23",
+    "page": "8476-8489"
+   },
+   {
+    "doi": "10.1214/aoms/1177699803",
+    "ok": true,
+    "title": "A Robust Version of the Probability Ratio Test",
+    "venue": "The Annals of Mathematical Statistics",
+    "year": 1965,
+    "authors": "Peter J. Huber",
+    "vol": "36",
+    "issue": "6",
+    "page": "1753-1758"
+   },
+   {
+    "doi": "10.1007/BF01588971",
+    "ok": true,
+    "title": "An analysis of approximations for maximizing submodular set functions—I",
+    "venue": "Mathematical Programming",
+    "year": 1978,
+    "authors": "G. L. Nemhauser, L. A. Wolsey, M. L. Fisher",
+    "vol": "14",
+    "issue": "1",
+    "page": "265-294"
+   },
+   {
+    "doi": "10.1109/TCOM.1967.1089532",
+    "ok": true,
+    "title": "The Divergence and Bhattacharyya Distance Measures in Signal Selection",
+    "venue": "IEEE Transactions on Communications",
+    "year": 1967,
+    "authors": "T. Kailath",
+    "vol": "15",
+    "issue": "1",
+    "page": "52-60"
+   },
+   {
+    "doi": "10.1109/ICRA48891.2023.10161227",
+    "ok": true,
+    "title": "GNM: A General Navigation Model to Drive Any Robot",
+    "venue": "2023 IEEE International Conference on Robotics and Automation (ICRA)",
+    "year": 2023,
+    "authors": "Dhruv Shah, Ajay Sridhar, Arjun Bhorkar, Noriaki Hirose, Sergey Levine",
+    "page": "7226-7233"
+   },
+   {
+    "doi": "10.1016/j.isprsjprs.2025.03.029",
+    "ok": true,
+    "title": "Reliable-loc: Robust sequential LiDAR global localization in large-scale street scenes based on verifiable cues",
+    "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+    "year": 2025,
+    "authors": "Xianghong Zou, Jianping Li, Weitong Wu, Fuxun Liang, Bisheng Yang, Zhen Dong",
+    "vol": "224",
+    "page": "287-301"
+   },
+   {
+    "doi": "10.1109/ICRA48891.2023.10160957",
+    "ok": true,
+    "title": "Portable Multi-Hypothesis Monte Carlo Localization for Mobile Robots",
+    "venue": "2023 IEEE International Conference on Robotics and Automation (ICRA)",
+    "year": 2023,
+    "authors": "Alberto García, Francisco Martín, José Miguel Guerrero, Francisco J. Rodríguez, Vicente Matellán",
+    "page": "1933-1939"
+   }
+  ],
+  "arxiv_api_entries": [
+   {
+    "id": "2205.10906v1",
+    "published": "2022-05-22",
+    "title": "Monitoring of Perception Systems: Deterministic, Probabilistic, and Learning-based Fault Detection and Identification",
+    "authors": "Pasquale Antonante, Heath Nilsen, Luca Carlone"
+   },
+   {
+    "id": "2411.07815v2",
+    "published": "2024-11-09",
+    "title": "Reliable-loc: Robust sequential LiDAR global localization in large-scale street scenes based on verifiable cues",
+    "authors": "Xianghong Zou, Jianping Li, Weitong Wu, Fuxun Liang, Bisheng Yang, Zhen Dong"
+   },
+   {
+    "id": "1610.03344v3",
+    "published": "2016-10-11",
+    "title": "Attention and Anticipation in Fast Visual-Inertial Navigation",
+    "authors": "Luca Carlone, Sertac Karaman"
+   },
+   {
+    "id": "2610.23841v1",
+    "published": "2026-10-16",
+    "title": "StopWatch: Goal Grounding for Object-goal Navigation",
+    "authors": "Xinhao Liu, Yunsheng Tian, Yuheng Qiu, Pieter Abbeel, Xi Chen, Guanya Shi, Chen Feng"
+   },
+   {
+    "id": "1102.3975v2",
+    "published": "2011-02-19",
+    "title": "Submodular meets Spectral: Greedy Algorithms for Subset Selection, Sparse Approximation and Dictionary Selection",
+    "authors": "Abhimanyu Das, David Kempe"
+   },
+   {
+    "id": "2309.16164v1",
+    "published": "2023-09-28",
+    "title": "Learning to Terminate in Object Navigation",
+    "authors": "Yuhang Song, Anh Nguyen, Chun-Yi Lee"
+   },
+   {
+    "id": "2209.07586v1",
+    "published": "2022-09-15",
+    "title": "Portable Multi-Hypothesis Monte Carlo Localization for Mobile Robots",
+    "authors": "Alberto Garcia, Francisco Martin, Jose Miguel Guerrero, Francisco J. Rodriguez, Vicente Matellan"
+   },
+   {
+    "id": "2508.13488v2",
+    "published": "2025-08-19",
+    "title": "ROVER: Robust Loop Closure Verification with Trajectory Prior in Repetitive Environments",
+    "authors": "Jingwen Yu, Jiayi Yang, Jianhao Jiao, Anjun Hu, Zhonghang Liu, Jiankun Wang, Ping Tan, Hong Zhang"
+   },
+   {
+    "id": "2607.17103v2",
+    "published": "2026-07-19",
+    "title": "Move First, Commit Later: Selective LiDAR-to-BIM Global Initialization by Verifying Proposals Against Competing Explanations",
+    "authors": "Yujie Zhang, Yuxuan Guo, Zeheng Fan, Jinyue Liu, Xiaohui Jia, Guang Yang"
+   },
+   {
+    "id": "2610.28476v1",
+    "published": "2026-10-20",
+    "title": "CLOSER: Evidence-Aware Active Visual Verification for Embodied Object-Goal Navigation",
+    "authors": "Pengying Wu, Mingye Jiang, Yunze Hu, Zhejia Wen, Kangjie Zhou, Zongru Yang, Zhe Peng, Chang Liu"
+   },
+   {
+    "id": "1907.04904v1",
+    "published": "2019-07-10",
+    "title": "A Resource-Aware Approach to Collaborative Loop Closure Detection with Provable Performance Guarantees",
+    "authors": "Yulun Tian, Kasra Khosoussi, Jonathan P. How"
+   },
+   {
+    "id": "1203.4626v4",
+    "published": "2012-03-20",
+    "title": "Active sequential hypothesis testing",
+    "authors": "Mohammad Naghshvar, Tara Javidi",
+    "doi": "10.1214/13-AOS1144"
+   },
+   {
+    "id": "2407.08162v2",
+    "published": "2024-07-11",
+    "title": "Improving Visual Place Recognition Based Robot Navigation By Verifying Localization Estimates",
+    "authors": "Owen Claxton, Connor Malone, Helen Carson, Jason Ford, Gabe Bolton, Iman Shames, Michael Milford",
+    "doi": "10.1109/LRA.2024.3483045"
+   }
+  ],
+  "jmlr": {
+   "title": "Robust Submodular Observation Selection",
+   "authors": "Andreas Krause, H. Brendan McMahan, Carlos Guestrin, Anupam Gupta",
+   "ref": "JMLR 9(93):2761–2801, 2008",
+   "url": "https://jmlr.org/papers/v9/krause08b.html",
+   "ok": true
+  },
+  "github_checks": [
+   {
+    "repo": "https://github.com/QVPR/aarapsiproject",
+    "http": 200,
+    "note": "Claxton 2024 code (cited in paper footnote)"
+   },
+   {
+    "repo": "https://github.com/QVPR/predict2improve",
+    "http": 200,
+    "note": "Carson 2022 code (found via search; repo existence only)"
+   },
+   {
+    "repo": "https://github.com/MIT-SPARK/PerceptionMonitoring",
+    "http": 200,
+    "note": "Antonante 2023 code (cited in paper)"
+   },
+   {
+    "repo": "https://github.com/fmrico/mh_amcl",
+    "http": 200,
+    "note": "PMH-MCL (MH-AMCL) ROS 2 code (cited in paper) — candidate B4 implementation"
+   }
+  ],
+  "not_verified": [
+   "ROVER code: paper says code 'will be made available' at https://rover-lcv.github.io/ — not checked",
+   "Zhang 2026: no code link found in text",
+   "Shelly & Indelman 2022: no code link found"
+  ],
+  "read_status": [
+   {
+    "key": "Claxton2024",
+    "id": "10.1109/LRA.2024.3483045 / arXiv:2407.08162",
+    "read": "FT",
+    "src": "arXiv PDF v2 (Inv1 + re-fetched Inv3)"
+   },
+   {
+    "key": "Zhang2026_MoveFirst",
+    "id": "arXiv:2607.17103",
+    "read": "FT",
+    "src": "arXiv PDF v2 (Inv1 + re-fetched Inv3); preprint, not peer-reviewed"
+   },
+   {
+    "key": "ShellyIndelman2022",
+    "id": "10.1109/LRA.2022.3143298",
+    "read": "FT",
+    "src": "author PDF (Inv1)"
+   },
+   {
+    "key": "CarloneKaraman2019",
+    "id": "10.1109/TRO.2018.2872402 / arXiv:1610.03344",
+    "read": "FT",
+    "src": "arXiv PDF v3; related work, metrics (logdet, λmin), greedy/lazy algorithm, approximate-submodularity discussion inspected"
+   },
+   {
+    "key": "Antonante2023",
+    "id": "10.1016/j.artint.2023.103998 / arXiv:2205.10906",
+    "read": "FT",
+    "src": "arXiv PDF v1; contributions, diagnostic graphs, diagnosability, PAC bounds inspected"
+   },
+   {
+    "key": "Carson2022",
+    "id": "10.1109/LRA.2022.3191205",
+    "read": "FT",
+    "src": "QUT ePrints accepted manuscript (via web fetch); intro, background, SVM calibration method inspected"
+   },
+   {
+    "key": "Akai2019",
+    "id": "10.1109/LRA.2019.2929999",
+    "read": "FT",
+    "src": "Nagoya Univ. author PDF; aligned/misaligned/unknown MRF method and failure-detection context inspected"
+   },
+   {
+    "key": "Jensfelt2001",
+    "id": "10.1109/70.964673",
+    "read": "FT",
+    "src": "KTH author PDF; MHT hypothesis generation/probability update inspected"
+   },
+   {
+    "key": "Fox1998",
+    "id": "10.1016/S0921-8890(98)00049-9",
+    "read": "FT",
+    "src": "CMU RI PDF; expected-entropy action selection inspected"
+   },
+   {
+    "key": "Tian2021",
+    "id": "10.1177/0278364920948594 / arXiv:1907.04904",
+    "read": "FT",
+    "src": "arXiv PDF; budgeted submodular selection for geometric verification, 1−1/e barrier inspected"
+   },
+   {
+    "key": "Krause2008",
+    "id": "JMLR 9(93):2761–2801 (no DOI)",
+    "read": "FT",
+    "src": "jmlr.org PDF; greedy counterexample, Theorem 3 inapproximability, SATURATE Theorem 5 inspected"
+   },
+   {
+    "key": "ROVER2026",
+    "id": "10.1109/TASE.2026.3684100 / arXiv:2508.13488",
+    "read": "FT",
+    "src": "arXiv PDF v2; abstract, contributions (TPC score), discussion inspected"
+   },
+   {
+    "key": "NaghshvarJavidi2013",
+    "id": "10.1214/13-AOS1144 / arXiv:1203.4626",
+    "read": "FT",
+    "src": "arXiv PDF v4; Chernoff active hypothesis testing framing inspected"
+   },
+   {
+    "key": "PMHMCL2023",
+    "id": "10.1109/ICRA48891.2023.10160957 / arXiv:2209.07586",
+    "read": "FT",
+    "src": "arXiv PDF; multi-population MCL and Quality metric (Eq. 8) inspected"
+   },
+   {
+    "key": "ReliableLoc2025",
+    "id": "10.1016/j.isprsjprs.2025.03.029 / arXiv:2411.07815",
+    "read": "AB",
+    "src": "PDF downloaded but only abstract inspected"
+   },
+   {
+    "key": "StopWatch2026",
+    "id": "arXiv:2610.23841",
+    "read": "AB",
+    "src": "abstract + Fig.1 caption only"
+   },
+   {
+    "key": "Arana2019",
+    "id": "10.1109/ICRA.2019.8794115",
+    "read": "AB",
+    "src": "NSF PAR PDF fetch failed from box (curl error 35; web fetch 504); abstract via search excerpt"
+   },
+   {
+    "key": "Hafez2020",
+    "id": "10.1109/LRA.2020.2975769",
+    "read": "AB",
+    "src": "NSF PAR PDF fetch failed (same); abstract only"
+   },
+   {
+    "key": "JoergerPervan2019",
+    "id": "10.1109/TAES.2018.2850381",
+    "read": "AB",
+    "src": "NSF PAR PDF fetch failed; abstract only"
+   },
+   {
+    "key": "SeqSLAM2012",
+    "id": "10.1109/ICRA.2012.6224623",
+    "read": "AB",
+    "src": "QUT ePrints 403; mirror returned HTML; abstract/metadata only"
+   },
+   {
+    "key": "Akai2022_TITS",
+    "id": "10.1109/TITS.2022.3164397",
+    "read": "AB",
+    "src": "metadata/abstract (Inv1)"
+   },
+   {
+    "key": "ESVNav2026",
+    "id": "10.1109/LRA.2026.3760726",
+    "read": "META",
+    "src": "Crossref metadata only — content not read"
+   },
+   {
+    "key": "CLOSER2026",
+    "id": "arXiv:2610.28476",
+    "read": "AB",
+    "src": "arXiv metadata/abstract (Inv1)"
+   },
+   {
+    "key": "Chernoff1959",
+    "id": "10.1214/aoms/1177706205",
+    "read": "META",
+    "src": "Crossref metadata; content known via Naghshvar & Javidi FT"
+   },
+   {
+    "key": "Huber1965",
+    "id": "10.1214/aoms/1177699803",
+    "read": "META",
+    "src": "Crossref metadata only"
+   },
+   {
+    "key": "Nemhauser1978",
+    "id": "10.1007/BF01588971",
+    "read": "META",
+    "src": "Crossref metadata only"
+   },
+   {
+    "key": "Kailath1967",
+    "id": "10.1109/TCOM.1967.1089532",
+    "read": "META",
+    "src": "Crossref metadata only"
+   },
+   {
+    "key": "DasKempe2011",
+    "id": "arXiv:1102.3975",
+    "read": "META",
+    "src": "arXiv metadata only"
+   },
+   {
+    "key": "SongNguyenLee2023_LearningToTerminate",
+    "id": "arXiv:2309.16164",
+    "read": "META",
+    "src": "arXiv metadata only"
+   },
+   {
+    "key": "GNM2023",
+    "id": "10.1109/ICRA48891.2023.10161227 / arXiv:2210.03370",
+    "read": "AB",
+    "src": "Crossref metadata + search excerpt on temporal-distance mechanism; not FT"
+   }
+  ]
+ },
+ "investigation_4": {
+  "verified_at_utc": "2026-12-13T17:34Z",
+  "scope": "E0 handoff + candidate amendment audit (13 Dec 2026). Additive only; no earlier record modified.",
+  "methods": "Crossref REST /works/<doi>; OpenAlex /works/doi:; Semantic Scholar Graph API /paper/DOI:; arXiv export API id_list=2607.17103v1,v2 (200 on retry; earlier calls 429) and arxiv.org/abs dateline; ieeexplore.ieee.org/document/11828227 via web fetch; raw.githubusercontent.com README/package.xml",
+  "ESVNav": {
+   "doi": "10.1109/LRA.2026.3760726",
+   "resolves": true,
+   "doi_redirects_to": "https://ieeexplore.ieee.org/document/11828227/",
+   "title": "ESVNav: Evidence Based Stop Verification for Vision-and-Language Navigation in Continuous Environments",
+   "authors": [
+    "Rui Zhang",
+    "Chao Qi",
+    "Jianqin Yin"
+   ],
+   "venue": "IEEE Robotics and Automation Letters",
+   "pages": "1-8",
+   "volume": null,
+   "issue": null,
+   "crossref_created": "2026-12-04T20:08:36Z",
+   "issued_year": 2026,
+   "openalex_id": "W7242634985",
+   "openalex_created": "2026-12-05",
+   "semantic_scholar_paperId": "4bb9ab746c423191ae3fe3d58af12b8eb6d77199",
+   "open_access": "closed (OpenAlex is_oa=false; Semantic Scholar openAccessPdf status CLOSED); no arXiv preprint found (arXiv API title query rate-limited; WebSearch found none)",
+   "abstract_source": "OpenAlex abstract_inverted_index; same text shown on IEEE Xplore document page",
+   "abstract": "Reliable stopping remains a critical challenge in Vision-and-Language Navigation in Continuous Environments (VLN-CE). In policies that jointly score STOP and movement candidates, decisions often concentrate near the current pose, a phenomenon we term the local action horizon. Consequently, a high STOP score frequently reflects a local preference over nearby actions rather than task completion. We propose ESVNav, a plug-in stop verification framework that evaluates each local STOP prediction as a proposal before termination while keeping the navigation backbone frozen. Its verifier combines Graph Route Support, which uses a speaker model to check route consistency with the instruction, and Endpoint Grounding, which uses CLIP to match the panoramic view against the target description. When a proposal is rejected, the agent continues navigating. On R2R-CE val unseen, ESVNav improves the success rate (SR) of four backbones by 1 to 3 points, raising ETP-R1 from 65% to 68%, while achieving 84.5% to 100% rejection precision and zero false rejections on BEVBert and ETP-R1. Evaluation on RxR-CE shows consistent directional gains. These results demonstrate that decoupling stop verification from local action scoring effectively improves termination reliability without retraining existing VLN-CE agents.",
+   "read_status": "AB (abstract only; manuscript not obtained, paywalled)",
+   "note": "Crossref publication date is year-only (2026); aggregators show 2026-01-01 as a placeholder. Crossref record created 2026-12-04, i.e. an early-access style record with no volume/issue. Different 'Zhang' from arXiv:2607.17103 (Yujie Zhang et al.)."
+  },
+  "ROVER": {
+   "doi": "10.1109/TASE.2026.3684100",
+   "crossref_ok": true,
+   "title": "ROVER: Robust Loop Closure Verification With Trajectory Prior in Repetitive Environments",
+   "venue": "IEEE Transactions on Automation Science and Engineering",
+   "volume": "23",
+   "pages": "8476-8489",
+   "crossref_created": "2026-04-16T19:56:02Z",
+   "references_count": 59,
+   "arxiv": "2508.13488",
+   "arxiv_v1": "2025-08-19",
+   "arxiv_v2_last_revised": "2026-09-13",
+   "open_access": "green via arXiv (OpenAlex/S2); publisher version closed",
+   "project_page": "https://rover-lcv.github.io/ (HTTP 200; page shows abstract; code/dataset availability not verified; PDF v2 text says code 'will be made available ... upon publication')",
+   "local_pdf": "literature/inv3/rover_2025.pdf (arXiv v2), sha256 d093086c54e46efbbc0b70a70c9b766e3087fffa03d5f6aa81dd9a04a947a967",
+   "read_status": "FT (arXiv v2) per Investigation 3; published T-ASE version not compared with arXiv v2"
+  },
+  "Zhang_MoveFirstCommitLater": {
+   "arxiv": "2607.17103",
+   "versions": {
+    "v1": {
+     "submitted": "2026-07-19T07:15:43Z",
+     "title": "Move First, Commit Later: Selective LiDAR-to-BIM Global Initialization via Sequential Consensus with Symmetry-Aware Abstention",
+     "authors": [
+      "Yujie Zhang",
+      "Yuxuan Guo",
+      "Jiashuo Zheng",
+      "Zeheng Fan",
+      "Xiaohui Jia",
+      "Jinyue Liu"
+     ],
+     "comment": "8 pages, 6 figures, 3 tables. Preprint",
+     "local_pdf": "literature/inv3/zhang_2026_v1.pdf",
+     "sha256": "ba2149593db0317a2c8e8ba0b60c79bb609df7dfb5c7f3793a486431ad26c075"
+    },
+    "v2": {
+     "submitted": "2026-10-19T13:26:15Z",
+     "title": "Move First, Commit Later: Selective LiDAR-to-BIM Global Initialization by Verifying Proposals Against Competing Explanations",
+     "authors": [
+      "Yujie Zhang",
+      "Yuxuan Guo",
+      "Zeheng Fan",
+      "Jinyue Liu",
+      "Xiaohui Jia",
+      "Guang Yang"
+     ],
+     "comment": "8 pages, 5 figures, 2 tables. Substantially revised version with an updated method and expanded evaluation",
+     "local_pdf": "literature/inv3/zhang_2026.pdf",
+     "sha256": "1225814d292d11b76b24e47a3418f3f08af3df7c4e455b851fcf3e7f47903885"
+    }
+   },
+   "note": "Earlier arxiv_api_entries record for 2607.17103v2 shows published 2026-07-19T07:15:43Z; that is the arXiv API <published> field = v1 date. v2 update date is 2026-10-19T13:26:15Z. Competing-explanation verification (the mechanism in Investigation 3) is v2 only; v1 describes a different method (sequential consensus with symmetry-aware abstention). Domain is LiDAR-to-BIM global initialisation, not arrival verification."
+  },
+  "references_1_to_4_recheck": [
+   {
+    "ref": 1,
+    "doi": "10.1007/BF01588971",
+    "crossref_http": 200,
+    "title": "An analysis of approximations for maximizing submodular set functions—I",
+    "authors": "Nemhauser, Wolsey, Fisher",
+    "year": 1978,
+    "vol": "14",
+    "pages": "265-294"
+   },
+   {
+    "ref": 2,
+    "url": "https://jmlr.org/papers/v9/krause08b.html",
+    "http": 200,
+    "title": "Robust Submodular Observation Selection"
+   },
+   {
+    "ref": 3,
+    "doi": "10.1214/aoms/1177699803",
+    "crossref_http": 200,
+    "title": "A Robust Version of the Probability Ratio Test",
+    "authors": "Huber",
+    "year": 1965,
+    "vol": "36",
+    "pages": "1753-1758"
+   },
+   {
+    "ref": 4,
+    "doi": "10.1109/LRA.2024.3483045",
+    "crossref_http": 200,
+    "title": "Improving Visual Place Recognition Based Robot Navigation by Verifying Localization Estimates",
+    "authors": "Claxton et al.",
+    "year": 2024,
+    "vol": "9",
+    "pages": "11098-11105"
+   }
+  ],
+  "B4_mh_amcl": {
+   "navigation-gridmap/mh_amcl": {
+    "http": 200,
+    "readme_title": "Multi-Hypothesis AMCL (MH-AMCL) in non-planar environments",
+    "requires": "ROS 2 Rolling (README); package.xml depends on grid_map_msgs, grid_map_ros, octomap_*, pcl_*, mh_amcl_msgs; subscribes grid_map_map/octomap_map; README Run section says 'Coomin Soon'"
+   },
+   "fmrico/mh_amcl": {
+    "http": 200,
+    "readme_title": "Multi-Hypothesis AMCL (MH-AMCL)",
+    "requires": "ROS 2 Rolling (README); subscribes scan (LaserScan) + map (OccupancyGrid); has tb3 simulation launch",
+    "note": "repo cited by PMH-MCL paper per Investigation 3; planar variant"
+   },
+   "caveat": "GitHub API returned 403 (rate limit); no build attempted; repo recency/license not checked"
+  }
+ }
+}
